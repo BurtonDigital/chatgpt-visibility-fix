@@ -8,7 +8,7 @@ For any business with a website: restaurants, contractors, salons, dental office
 
 ## The Problem Most Business Owners Don't Know They Have
 
-ChatGPT, Google AI, Perplexity, and Siri are all answering questions by reading websites directly. When someone asks "who's the best plumber in Fayetteville" or "find me a good Italian restaurant nearby," AI tools scan the web for answers.
+ChatGPT, Google AI, Perplexity, and Siri are all answering questons by reading websites directly. When someone asks "who's the best plumber in Fayetteville" or "find me a good Italian restaurant nearby," AI tools scan the web for answers.
 
 Businesses that have set up their site correctly get mentioned. Businesses that haven't get ignored — even if they rank well on Google.
 
@@ -67,7 +67,7 @@ Plus plain-English, platform-specific instructions for publishing it on your sit
 
 ## Get the Full Skill
 
-**[$29 on Gumroad](https://burtondigital.gumroad.com/l/chatgpt-visibility)** — instant download, 30-day refund guarantee.
+**[$29 on Gumroad](https://burtondigital.gumroad.com/l/chatgpt-visibility-fix)** — instant download, 30-day refund guarantee.
 
 Includes:
 - Full SKILL.md (install directly into Claude)
